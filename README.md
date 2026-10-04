@@ -14,11 +14,9 @@ This is a fresh profile where I’ll be uploading some smaller projects, experim
 
 ### A Bit About Me
 
-🐹 I have a hamster and 🐟 9 fish 
+🐹 I have a hamster and 🐟 8 fish 
 
 🍵 I live off of caffeine and hope that my code runs the first time
-
-📺 If I am not doing school, I am watching YouTube or a kdrama 
 
 🧱 I like building things that are simple, useful, and easy to understand
 
